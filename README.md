@@ -143,7 +143,13 @@ To migrate safely:
 
 ## Installation
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Spit68&repository=Fresh-Intellivent-Sky&category=integration)
+**Install via Home Assistant Marketplace**
+
+[![Install Fresh Intellivent Sky](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Spit68&repository=Fresh-Intellivent-Sky&category=integration)
+
+**Configure Fresh Intellivent Sky (after installation)**
+
+[![Configure Fresh Intellivent Sky](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=fresh_intellivent_sky)
 
 ### Manual install via HACS
 
