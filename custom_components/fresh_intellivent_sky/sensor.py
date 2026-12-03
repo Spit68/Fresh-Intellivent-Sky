@@ -300,23 +300,23 @@ class FreshIntelliventSkySensor(
         ):
             self._attr_options = {
                 "mode": [
-                    "Off", "Constant speed", "Light", "Humidity",
-                    "Timer", "VOC", "Automatic cycle", "Pause",
-                    "Boost", "Motor test", "Humidity sinking",
-                    "Unknown", "Delayed start",
+                    "off", "constant_speed", "light", "humidity",
+                    "timer", "voc", "automatic_cycle", "pause",
+                    "boost", "motor_test", "humidity_sinking",
+                    "unknown", "delayed_start",
                 ],
                 "active_trigger_name": [
-                    "None", "Humidity", "Presence", "Timer",
-                    "VOC", "Automatic cycle", "Pause", "Boost",
-                    "Motor test", "Humidity sinking", "Unknown",
-                    "Delayed start",
+                    "none", "humidity", "presence", "timer",
+                    "voc", "automatic_cycle", "pause", "boost",
+                    "motor_test", "humidity_sinking", "unknown",
+                    "delayed_start",
                 ],
                 "motor_speed_name": [
-                    "Off", "Constant", "Timer", "Humidity",
-                    "Automatic cycles", "VOC", "Boost / Special",
-                    "Unknown",
+                    "off", "constant", "timer", "humidity",
+                    "automatic_cycles", "voc", "boost_special",
+                    "unknown",
                 ],
-            }[entity_description.key]        
+            }[entity_description.key]     
 
         name = f"{device.manufacturer} {device.name}"
 

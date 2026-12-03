@@ -121,25 +121,25 @@
       "humidity_detection": {
         "name": "Fugt følsomhed",
         "state": {
-          "Low": "Lav",
-          "Medium": "Medium",
-          "High": "Høj"
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
         }
       },
       "light_detection": {
         "name": "Lys følsomhed",
         "state": {
-          "Low": "Lav",
-          "Medium": "Medium",
-          "High": "Høj"
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
         }
       },
       "voc_detection": {
         "name": "VOC følsomhed",
         "state": {
-          "Low": "Lav",
-          "Medium": "Medium",
-          "High": "Høj"
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
         }
       },
       "copy_from_device": {
@@ -227,49 +227,49 @@
       "mode": {
         "name": "Tilstand",
         "state": {
-          "Off": "Slukket",
-          "Constant speed": "Konstant hastighed",
-          "Light": "Lys",
-          "Humidity": "Fugt",
-          "Timer": "Timer",
-          "VOC": "VOC",
-          "Automatic cycle": "Automatisk udluftning",
-          "Pause": "Pause",
-          "Boost": "Boost",
-          "Motor test": "Motortest",
-          "Humidity sinking": "Faldende luftfugtighed",
-          "Unknown": "Ukendt",
-          "Delayed start": "Forsinket start"
+          "off": "Slukket",
+          "constant_speed": "Konstant hastighed",
+          "light": "Lys",
+          "humidity": "Fugt",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic_cycle": "Automatisk udluftning",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor_test": "Motortest",
+          "humidity_sinking": "Faldende luftfugtighed",
+          "unknown": "Ukendt",
+          "delayed_start": "Forsinket start"
         }
       },
       "active_trigger": {
         "name": "Aktiv udløser",
         "state": {
-          "None": "Ingen",
-          "Humidity": "Fugt",
-          "Presence": "Lys",
-          "Timer": "Timer",
-          "VOC": "VOC",
-          "Automatic cycle": "Automatisk udluftning",
-          "Pause": "Pause",
-          "Boost": "Boost",
-          "Motor test": "Motortest",
-          "Humidity sinking": "Faldende luftfugtighed",
-          "Unknown": "Ukendt",
-          "Delayed start": "Forsinket start"
+          "none": "Ingen",
+          "humidity": "Fugt",
+          "presence": "Lys",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic_cycle": "Automatisk udluftning",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor_test": "Motortest",
+          "humidity_sinking": "Faldende luftfugtighed",
+          "unknown": "Ukendt",
+          "delayed_start": "Forsinket start"
         }
       },
       "motor_speed": {
         "name": "Motorhastighedstype",
         "state": {
-          "Off": "Slukket",
-          "Constant": "Konstant",
-          "Timer": "Timer",
-          "Humidity": "Fugt",
-          "Automatic cycles": "Automatisk udluftning",
-          "VOC": "VOC",
-          "Boost / Special": "Boost / Special",
-          "Unknown": "Ukendt"
+          "off": "Slukket",
+          "constant": "Konstant",
+          "timer": "Timer",
+          "humidity": "Fugt",
+          "automatic_cycles": "Automatisk udluftning",
+          "voc": "VOC",
+          "boost_special": "Boost / Special",
+          "unknown": "Ukendt"
         }
       },	  
       "mode_raw": {

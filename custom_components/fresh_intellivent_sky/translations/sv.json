@@ -121,25 +121,25 @@
       "humidity_detection": {
         "name": "Luftfuktighetssensor",
         "state": {
-          "Low": "Låg",
-          "Medium": "Medium",
-          "High": "Hög"
+          "low": "Låg",
+          "medium": "Medium",
+          "high": "Hög"
         }
       },
       "light_detection": {
         "name": "Ljussensor",
         "state": {
-          "Low": "Låg",
-          "Medium": "Medium",
-          "High": "Hög"
+          "low": "Låg",
+          "medium": "Medium",
+          "high": "Hög"
         }
       },
       "voc_detection": {
         "name": "Luftkvalitetssensor",
         "state": {
-          "Low": "Låg",
-          "Medium": "Medium",
-          "High": "Hög"
+          "low": "Låg",
+          "medium": "Medium",
+          "high": "Hög"
         }
       },
 	  "copy_from_device": {
@@ -227,49 +227,49 @@
       "mode": {
         "name": "Läge",
         "state": {
-          "Off": "Av",
-          "Constant speed": "Konstant hastighet",
-          "Light": "Ljus",
-          "Humidity": "Luftfuktighet",
-          "Timer": "Timer",
-          "VOC": "Luftkvalitet",
-          "Automatic cycle": "Automatisk vädring",
-          "Pause": "Paus",
-          "Boost": "Boost",
-          "Motor test": "Motortest",
-          "Humidity sinking": "Sjunkande luftfuktighet",
-          "Unknown": "Okänd",
-          "Delayed start": "Fördröjd start"
+          "off": "Av",
+          "constant_speed": "Konstant hastighet",
+          "light": "Ljus",
+          "humidity": "Luftfuktighet",
+          "timer": "Timer",
+          "voc": "Luftkvalitet",
+          "automatic_cycle": "Automatisk vädring",
+          "pause": "Paus",
+          "boost": "Boost",
+          "motor_test": "Motortest",
+          "humidity_sinking": "Sjunkande luftfuktighet",
+          "unknown": "Okänd",
+          "delayed_start": "Fördröjd start"
         }
       },
       "active_trigger": {
         "name": "Aktiv utlösare",
         "state": {
-          "None": "Ingen",
-          "Humidity": "Luftfuktighet",
-          "Presence": "Ljus",
-          "Timer": "Timer",
-          "VOC": "Luftkvalitet",
-          "Automatic cycle": "Automatisk vädring",
-          "Pause": "Paus",
-          "Boost": "Boost",
-          "Motor test": "Motortest",
-          "Humidity sinking": "Sjunkande luftfuktighet",
-          "Unknown": "Okänd",
-          "Delayed start": "Fördröjd start"
+          "none": "Ingen",
+          "humidity": "Luftfuktighet",
+          "presence": "Ljus",
+          "timer": "Timer",
+          "voc": "Luftkvalitet",
+          "automatic_cycle": "Automatisk vädring",
+          "pause": "Paus",
+          "boost": "Boost",
+          "motor_test": "Motortest",
+          "humidity_sinking": "Sjunkande luftfuktighet",
+          "unknown": "Okänd",
+          "delayed_start": "Fördröjd start"
         }
       },
       "motor_speed": {
         "name": "Motorhastighetstyp",
         "state": {
-          "Off": "Av",
-          "Constant": "Konstant",
-          "Timer": "Timer",
-          "Humidity": "Luftfuktighet",
-          "Automatic cycles": "Automatisk vädring",
-          "VOC": "Luftkvalitet",
-          "Boost / Special": "Boost / Special",
-          "Unknown": "Okänd"
+          "off": "Av",
+          "constant": "Konstant",
+          "timer": "Timer",
+          "humidity": "Luftfuktighet",
+          "automatic_cycles": "Automatisk vädring",
+          "voc": "Luftkvalitet",
+          "boost_special": "Boost / Special",
+          "unknown": "Okänd"
         }
       },	  
       "mode_raw": {

@@ -2,9 +2,9 @@
 
 from typing import Union
 
-DETECTION_LOW = "Low"
-DETECTION_MEDIUM = "Medium"
-DETECTION_HIGH = "High"
+DETECTION_LOW = "low"
+DETECTION_MEDIUM = "medium"
+DETECTION_HIGH = "high"
 
 
 def validated_authentication_code(value: Union[bytes, bytearray, str]) -> bytearray:
@@ -78,7 +78,7 @@ def detection_int_as_string(
         if disable_low and regular_order is False:
             return DETECTION_MEDIUM
         return DETECTION_HIGH if regular_order else DETECTION_LOW
-    return "Unknown"
+    return "unknown"
 
 
 def detection_string_as_int(

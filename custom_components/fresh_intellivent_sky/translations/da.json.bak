@@ -1,0 +1,329 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Vælg en Fresh Intellivent SKY-enhed."
+      },
+      "auth_method": {
+        "description": "Der kræves en godkendelsesnøgle for at ændre indstillinger. Uden en nøgle kan integrationen kun læse værdier.",
+        "menu_options": {
+          "auth_fetch": "Hent nøgle fra ventilatoren",
+          "auth_manual": "Indtast nøgle manuelt",
+          "no_auth": "Ingen godkendelse (kun læsning)"
+        }
+      },
+      "auth_manual": {
+        "description": "Indtast godkendelsesnøglen til {name}.",
+        "data": {
+          "auth_key": "Godkendelsesnøgle"
+        }
+      },
+      "auth_fetch": {
+        "description": "Hold tænd/sluk- og Wi-Fi-knapperne på ventilatoren inde i 8 sekunder, indtil den begynder at blinke, og vælg derefter Næste."
+      },
+      "bluetooth_confirm": {
+        "description": "Konfigurer {name}?"
+      }
+    },
+    "abort": {
+      "no_devices_found": "Der blev ikke fundet nogen Fresh Intellivent SKY-enheder.",
+      "already_in_progress": "Konfigurationen er allerede i gang.",
+      "already_configured": "Denne enhed er allerede konfigureret.",
+      "cannot_connect": "Kunne ikke oprette forbindelse til ventilatoren.",
+      "unknown": "Ukendt fejl."
+    },
+    "error": {
+      "auth_code_only_zero": "Ventilatoren returnerede en godkendelseskode, der kun indeholdt nuller. Kontroller, at ventilatoren er i parringstilstand.",
+      "auth_code_empty": "Ventilatoren returnerede en tom godkendelseskode. Kontroller, at ventilatoren er i parringstilstand og inden for Bluetooth-rækkevidde.",
+      "invalid_auth_key": "Ugyldig godkendelsesnøgle.",
+      "auth_rejected": "Ventilatoren afviste nøglen. Vælg igen: hent nøglen fra ventilatoren, indtast en anden nøgle eller fortsæt uden godkendelse (kun læsning).",
+      "cannot_connect": "Kunne ikke oprette forbindelse til ventilatoren, så nøglen kunne ikke tjekkes. Kontroller, at ventilatoren har strøm og er inden for rækkevidde, luk mobilappen hvis den er åben, og prøv igen."
+    }
+  },
+  "exceptions": {
+    "copy_same_device": {
+      "message": "Kilde og destination må ikke være den samme Fresh Intellivent SKY."
+    },
+    "copy_devices_not_selected": {
+      "message": "Vælg både en kilde og en destination."
+    }
+  },
+  "entity": {
+    "button": {
+      "start_boost": {
+        "name": "Start boost"
+      },
+      "cancel_boost": {
+        "name": "Annuller boost"
+      },
+      "start_pause": {
+        "name": "Start pause"
+      },
+      "cancel_pause": {
+        "name": "Annuller pause"
+      },
+      "duplicate_settings": {
+        "name": "Dupliker indstillinger"
+      }
+    },
+    "number": {
+      "humidity_rpm": {
+        "name": "Fugt styring hastighed"
+      },
+      "voc_rpm": {
+        "name": "VOC styring hastighed"
+      },
+      "humidity_voc_rpm": {
+        "name": "Fugt- og luftkvalitets hastighed"
+      },
+      "constant_speed_rpm": {
+        "name": "Konstant hastighed"
+      },
+      "airing_rpm": {
+        "name": "Udluftnings hastighed"
+      },
+      "boost_rpm": {
+        "name": "Boost hastighed"
+      },
+      "airing_minutes": {
+        "name": "Udluftnings varighed"
+      },
+      "airing_cycle_period": {
+        "name": "Udluftnings interval"
+      },	  
+      "boost_minutes": {
+        "name": "Boost varighed"
+      },
+      "pause_minutes": {
+        "name": "Pause varighed"
+      },
+      "timer_and_light_rpm": {
+        "name": "Lys styring hastighed"
+      },
+      "timer_minutes": {
+        "name": "Lys efterløbstid"
+      },
+      "poll_interval": {
+        "name": "Opdaterings interval"
+      },
+      "timer_delay_minutes": {
+        "name": "Forsinkelse for ekstern indgang"
+      },
+      "night_mode_max_rpm": {
+        "name": "Nattilstand maks hastighed"
+      },
+      "silent_hours_max_rpm": {
+        "name": "Stille periode maks hastighed"
+      }
+    },
+    "select": {
+      "humidity_detection": {
+        "name": "Fugt følsomhed",
+        "state": {
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
+        }
+      },
+      "light_detection": {
+        "name": "Lys følsomhed",
+        "state": {
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
+        }
+      },
+      "voc_detection": {
+        "name": "VOC følsomhed",
+        "state": {
+          "low": "Lav",
+          "medium": "Medium",
+          "high": "Høj"
+        }
+      },
+      "copy_from_device": {
+        "name": "Kopier fra enhed"
+      },
+      "copy_to_device": {
+        "name": "Kopier til enhed"
+      },
+      "duct_size": {
+        "name": "Kanaldimension",
+        "state": {
+          "100_mm": "100 mm",
+          "125_mm": "125 mm"
+        }
+      },
+      "front_type": {
+        "name": "Fronttype",
+        "state": {
+          "standard": "Standard",
+          "design": "Design"
+        }
+      }	  
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Temperatur"
+      },
+      "humidity_raw": {
+        "name": "Fugt Sensor rå"
+      },
+      "voc_raw": {
+        "name": "VOC Sensor rå"
+      },
+      "light_raw": {
+        "name": "Lys Sensor rå"
+      },
+      "reference_raw": {
+        "name": "Reference rå"
+      },
+      "minimum_active": {
+        "name": "Minimum aktiv"
+      },
+      "error": {
+        "name": "Fejl"
+      },
+      "error_status": {
+        "name": "Fejlstatus",
+        "state": {
+          "no_error": "Ingen fejl",
+          "stm8_not_responding": "STM8 svarer ikke",
+          "high_temperature": "For høj temperatur",
+          "motor_not_running": "Motor kører ikke",
+          "touch_buttons": "Touch-knapper"
+        }
+      },	  
+      "sw_version": {
+        "name": "Firmware version"
+      },
+      "hw_version": {
+        "name": "Hardware version"
+      },	  
+      "rssi": {
+        "name": "Bluetooth signalstyrke"
+      },
+      "bluetooth_source": {
+        "name": "Bluetooth kilde"
+      },
+      "connection_status": {
+        "name": "Forbindelsesstatus",
+        "state": {
+          "disconnected": "Afbrudt",
+          "connecting": "Forbinder",
+          "connected": "Forbundet"
+        }
+      },	  
+      "last_successful_update": {
+        "name": "Sidste opdatering"
+      },	  
+      "rpm": {
+        "name": "Aktuel hastighed"
+      },
+      "airflow": {
+        "name": "Luftflow"
+      },	  
+      "mode": {
+        "name": "Tilstand",
+        "state": {
+          "off": "Slukket",
+          "constant speed": "Konstant hastighed",
+          "light": "Lys",
+          "humidity": "Fugt",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic cycle": "Automatisk udluftning",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor test": "Motortest",
+          "humidity sinking": "Faldende luftfugtighed",
+          "unknown": "Ukendt",
+          "delayed start": "Forsinket start"
+        }
+      },
+      "active_trigger": {
+        "name": "Aktiv udløser",
+        "state": {
+          "none": "Ingen",
+          "humidity": "Fugt",
+          "presence": "Lys",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic cycle": "Automatisk udluftning",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor test": "Motortest",
+          "humidity sinking": "Faldende luftfugtighed",
+          "unknown": "Ukendt",
+          "delayed start": "Forsinket start"
+        }
+      },
+      "motor_speed": {
+        "name": "Motorhastighedstype",
+        "state": {
+          "off": "Slukket",
+          "constant": "Konstant",
+          "timer": "Timer",
+          "humidity": "Fugt",
+          "automatic cycles": "Automatisk udluftning",
+          "voc": "VOC",
+          "boost / special": "Boost / Special",
+          "unknown": "Ukendt"
+        }
+      },	  
+      "mode_raw": {
+        "name": "Rå tilstand"
+      },
+      "boost_remaining": {
+        "name": "Resterende boost tid"
+      },
+      "pause_remaining": {
+        "name": "Resterende pause tid"
+      }
+    },
+    "switch": {
+      "constant_speed_enabled": {
+        "name": "Konstant hastighed"
+      },
+      "humidity_detection_enabled": {
+        "name": "Fugt styring"
+      },
+      "light_detection_enabled": {
+        "name": "Lys styring"
+      },
+      "voc_detection_enabled": {
+        "name": "VOC styring"
+      },
+      "keep_connection": {
+        "name": "Behold forbindelsen"
+      },
+      "debug_logs": {
+        "name": "Debug logs"
+      },
+      "night_mode": {
+        "name": "Nattilstand"
+      },
+      "airing_enabled": {
+        "name": "Udluftning styring"
+      },  
+      "silent_hours": {
+        "name": "Stille periode"
+      }
+    },
+    "time": {
+      "night_mode_start_time": {
+        "name": "Nattilstand starttid"
+      },
+      "night_mode_end_time": {
+        "name": "Nattilstand sluttid"
+      },
+      "silent_hours_start_time": {
+        "name": "Stille periode starttid"
+      },
+      "silent_hours_end_time": {
+        "name": "Stille periode sluttid"
+      }
+    }
+  }
+}

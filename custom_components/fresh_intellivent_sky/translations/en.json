@@ -121,25 +121,25 @@
       "humidity_detection": {
         "name": "Humidity Detection",
         "state": {
-          "Low": "Low",
-          "Medium": "Medium",
-          "High": "High"
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
         }
       },
       "light_detection": {
         "name": "Light Detection",
         "state": {
-          "Low": "Low",
-          "Medium": "Medium",
-          "High": "High"
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
         }
       },
       "voc_detection": {
         "name": "VOC Detection",
         "state": {
-          "Low": "Low",
-          "Medium": "Medium",
-          "High": "High"
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
         }
       },
 	  "copy_from_device": {
@@ -227,49 +227,49 @@
       "mode": {
         "name": "Mode",
         "state": {
-          "Off": "Off",
-          "Constant speed": "Constant speed",
-          "Light": "Light",
-          "Humidity": "Humidity",
-          "Timer": "Timer",
-          "VOC": "VOC",
-          "Automatic cycle": "Automatic cycle",
-          "Pause": "Pause",
-          "Boost": "Boost",
-          "Motor test": "Motor test",
-          "Humidity sinking": "Humidity sinking",
-          "Unknown": "Unknown",
-          "Delayed start": "Delayed start"
+          "off": "Off",
+          "constant_speed": "Constant speed",
+          "light": "Light",
+          "humidity": "Humidity",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic_cycle": "Automatic cycle",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor_test": "Motor test",
+          "humidity_sinking": "Humidity sinking",
+          "unknown": "Unknown",
+          "delayed_start": "Delayed start"
         }
       },
       "active_trigger": {
         "name": "Active Trigger",
         "state": {
-          "None": "None",
-          "Humidity": "Humidity",
-          "Presence": "Light",
-          "Timer": "Timer",
-          "VOC": "VOC",
-          "Automatic cycle": "Automatic cycle",
-          "Pause": "Pause",
-          "Boost": "Boost",
-          "Motor test": "Motor test",
-          "Humidity sinking": "Humidity sinking",
-          "Unknown": "Unknown",
-          "Delayed start": "Delayed start"
+          "none": "None",
+          "humidity": "Humidity",
+          "presence": "Light",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic_cycle": "Automatic cycle",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor_test": "Motor test",
+          "humidity_sinking": "Humidity sinking",
+          "unknown": "Unknown",
+          "delayed_start": "Delayed start"
         }
       },
       "motor_speed": {
         "name": "Motor Speed Type",
         "state": {
-          "Off": "Off",
-          "Constant": "Constant",
-          "Timer": "Timer",
-          "Humidity": "Humidity",
-          "Automatic cycles": "Automatic cycles",
-          "VOC": "VOC",
-          "Boost / Special": "Boost / Special",
-          "Unknown": "Unknown"
+          "off": "Off",
+          "constant": "Constant",
+          "timer": "Timer",
+          "humidity": "Humidity",
+          "automatic_cycles": "Automatic cycles",
+          "voc": "VOC",
+          "boost_special": "Boost / Special",
+          "unknown": "Unknown"
         }
       },
       "mode_raw": {

@@ -1,31 +1,31 @@
 from struct import unpack
 from typing import Any, Union
 
-MODE_UNKNOWN = "Unknown"
+MODE_UNKNOWN = "unknown"
 
 _TRIGGER_MODES = {
-    0: "None",
-    1: "Humidity",
-    2: "Presence",
-    3: "Timer",
-    4: "VOC",
-    5: "Automatic cycle",
-    6: "Pause",
-    7: "Boost",
-    8: "Motor test",
-    9: "Humidity sinking",
-    10: "Unknown",
-    11: "Delayed start",
+    0: "none",
+    1: "humidity",
+    2: "presence",
+    3: "timer",
+    4: "voc",
+    5: "automatic_cycle",
+    6: "pause",
+    7: "boost",
+    8: "motor_test",
+    9: "humidity_sinking",
+    10: "unknown",
+    11: "delayed_start",
 }
 
 _MOTOR_SPEED_MODES = {
-    0: "Off",
-    1: "Constant",
-    2: "Timer",
-    3: "Humidity",
-    4: "Automatic cycles",
-    5: "VOC",
-    6: "Boost / Special",
+    0: "off",
+    1: "constant",
+    2: "timer",
+    3: "humidity",
+    4: "automatic_cycles",
+    5: "voc",
+    6: "boost_special",
 }
 
 class SkySensors:
@@ -78,11 +78,11 @@ class SkySensors:
         self.status = bool(self.flags)
 
         if self.mode_raw == 0:
-            self.mode = "Off"
+            self.mode = "off"
         elif self.active_trigger == 0:
-            self.mode = "Constant speed"
+            self.mode = "constant_speed"
         elif self.active_trigger == 2:
-            self.mode = "Light"
+            self.mode = "light"
         else:
             self.mode = self.active_trigger_name
 

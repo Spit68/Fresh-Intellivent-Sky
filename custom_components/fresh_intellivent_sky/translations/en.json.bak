@@ -1,0 +1,329 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Select a Fresh Intellivent SKY device."
+      },
+      "auth_method": {
+        "description": "An authentication key is required to change settings. Without a key, the integration can only read values.",
+        "menu_options": {
+          "auth_fetch": "Fetch key from fan",
+          "auth_manual": "Enter key manually",
+          "no_auth": "No authentication (read-only)"
+        }
+      },
+      "auth_manual": {
+        "description": "Enter the authentication key for {name}.",
+        "data": {
+          "auth_key": "Authentication key"
+        }
+      },
+      "auth_fetch": {
+        "description": "Press and hold the power and Wi-Fi buttons on the fan for 8 seconds until it starts flashing, then select Next."
+      },
+      "bluetooth_confirm": {
+        "description": "Set up {name}?"
+      }
+    },
+    "abort": {
+      "no_devices_found": "No Fresh Intellivent SKY devices were found.",
+      "already_in_progress": "Configuration is already in progress.",
+      "already_configured": "This device is already configured.",
+      "cannot_connect": "Could not connect to the fan.",
+      "unknown": "Unexpected error."
+    },
+    "error": {
+      "auth_code_only_zero": "The fan returned an authentication code containing only zeros. Check that the fan is in pairing mode.",
+      "auth_code_empty": "The fan returned an empty authentication code. Check that the fan is in pairing mode and within Bluetooth range.",
+      "invalid_auth_key": "Invalid authentication key.",
+      "auth_rejected": "The fan rejected the key. Choose again: fetch the key from the fan, enter another key, or continue without authentication (read-only).",
+      "cannot_connect": "Could not connect to the fan, so the key could not be checked. Check that the fan has power and is within range, close the mobile app if it is open, and try again."
+    }
+  },
+  "exceptions": {
+    "copy_same_device": {
+      "message": "Source and destination cannot be the same Fresh Intellivent SKY."
+    },
+	"copy_devices_not_selected": {
+      "message": "Select both a source and a destination."
+    }
+  },
+  "entity": {
+    "button": {
+      "start_boost": {
+        "name": "Start Boost"
+      },
+      "cancel_boost": {
+        "name": "Cancel Boost"
+      },
+      "start_pause": {
+        "name": "Start Pause"
+      },
+      "cancel_pause": {
+        "name": "Cancel Pause"
+      },
+	  "duplicate_settings": {
+        "name": "Duplicate Settings"
+      }
+    },
+    "number": {
+      "humidity_rpm": {
+        "name": "Humidity Speed"
+      },
+      "voc_rpm": {
+        "name": "VOC Speed"
+      },
+	  "humidity_voc_rpm": {
+        "name": "Humidity and air quality speed"
+      },
+      "constant_speed_rpm": {
+        "name": "Constant Speed"
+      },
+      "airing_rpm": {
+        "name": "Airing Speed"
+      },
+      "boost_rpm": {
+        "name": "Boost Speed"
+      },
+      "airing_minutes": {
+        "name": "Airing Duration"
+      },
+      "airing_cycle_period": {
+        "name": "Airing Interval"
+      },	  
+      "boost_minutes": {
+        "name": "Boost Duration"
+      },
+      "pause_minutes": {
+        "name": "Pause Duration"
+      },
+      "timer_and_light_rpm": {
+        "name": "Light Speed"
+      },
+      "timer_minutes": {
+        "name": "Light After Run"
+      },
+      "poll_interval": {
+        "name": "Poll Interval"
+      },
+      "timer_delay_minutes": {
+        "name": "External Input Delay Time"
+      },
+      "night_mode_max_rpm": {
+        "name": "Night Mode Maximum Speed"
+      },
+      "silent_hours_max_rpm": {
+        "name": "Silent Hours Maximum Speed"
+      }
+    },
+    "select": {
+      "humidity_detection": {
+        "name": "Humidity Detection",
+        "state": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "light_detection": {
+        "name": "Light Detection",
+        "state": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "voc_detection": {
+        "name": "VOC Detection",
+        "state": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+	  "copy_from_device": {
+        "name": "Copy From Device"
+      },
+      "copy_to_device": {
+        "name": "Copy To Device"
+      },
+      "duct_size": {
+        "name": "Duct Size",
+        "state": {
+          "100_mm": "100 mm",
+          "125_mm": "125 mm"
+        }
+      },
+      "front_type": {
+        "name": "Front Type",
+        "state": {
+          "standard": "Standard",
+          "design": "Design"
+        }
+      }	  
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Temperature"
+      },
+      "humidity_raw": {
+        "name": "Humidity Sensor Raw"
+      },
+      "voc_raw": {
+        "name": "VOC Sensor Raw"
+      },
+      "light_raw": {
+        "name": "Light Sensor Raw"
+      },
+      "reference_raw": {
+        "name": "Reference Raw"
+      },
+      "minimum_active": {
+        "name": "Minimum Active"
+      },
+      "error": {
+        "name": "Error"
+      },
+      "error_status": {
+        "name": "Error Status",
+        "state": {
+          "no_error": "No error",
+          "stm8_not_responding": "STM8 not responding",
+          "high_temperature": "High temperature",
+          "motor_not_running": "Motor not running",
+          "touch_buttons": "Touch buttons"
+        }
+      },	  
+      "sw_version": {
+        "name": "Firmware Version"
+      },
+      "hw_version": {
+        "name": "Hardware Version"
+      },	 
+      "rssi": {
+        "name": "Bluetooth Signal Strength"
+      },
+      "bluetooth_source": {
+        "name": "Bluetooth Source"
+      },	
+      "connection_status": {
+        "name": "Connection Status",
+        "state": {
+          "disconnected": "Disconnected",
+          "connecting": "Connecting",
+          "connected": "Connected"
+        }
+      },	  
+      "last_successful_update": {
+        "name": "Last Update"
+      },	  
+      "rpm": {
+        "name": "Current Speed"
+      },
+      "airflow": {
+        "name": "Airflow"
+      },	  
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "off": "Off",
+          "constant speed": "Constant speed",
+          "light": "Light",
+          "humidity": "Humidity",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic cycle": "Automatic cycle",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor test": "Motor test",
+          "humidity sinking": "Humidity sinking",
+          "unknown": "Unknown",
+          "delayed start": "Delayed start"
+        }
+      },
+      "active_trigger": {
+        "name": "Active Trigger",
+        "state": {
+          "none": "None",
+          "humidity": "Humidity",
+          "presence": "Light",
+          "timer": "Timer",
+          "voc": "VOC",
+          "automatic cycle": "Automatic cycle",
+          "pause": "Pause",
+          "boost": "Boost",
+          "motor test": "Motor test",
+          "humidity sinking": "Humidity sinking",
+          "unknown": "Unknown",
+          "delayed start": "Delayed start"
+        }
+      },
+      "motor_speed": {
+        "name": "Motor Speed Type",
+        "state": {
+          "off": "Off",
+          "constant": "Constant",
+          "timer": "Timer",
+          "humidity": "Humidity",
+          "automatic cycles": "Automatic cycles",
+          "voc": "VOC",
+          "boost / special": "Boost / Special",
+          "unknown": "Unknown"
+        }
+      },
+      "mode_raw": {
+        "name": "Mode Raw"
+      },
+      "boost_remaining": {
+        "name": "Boost Remaining Time"
+      },
+      "pause_remaining": {
+        "name": "Pause Remaining Time"
+      }
+    },
+    "switch": {
+      "constant_speed_enabled": {
+        "name": "Constant Speed"
+      },
+      "humidity_detection_enabled": {
+        "name": "Humidity Detection"
+      },
+      "light_detection_enabled": {
+        "name": "Light Detection"
+      },
+      "voc_detection_enabled": {
+        "name": "VOC Detection"
+      },
+      "keep_connection": {
+        "name": "Keep Connection"
+      },
+      "debug_logs": {
+        "name": "Debug logs"
+      },
+      "night_mode": {
+        "name": "Night Mode"
+      },
+      "airing_enabled": {
+        "name": "Airing"
+      },	  
+      "silent_hours": {
+        "name": "Silent Hours"
+      }
+    },
+    "time": {
+      "night_mode_start_time": {
+        "name": "Night Mode Start Time"
+      },
+      "night_mode_end_time": {
+        "name": "Night Mode End Time"
+      },
+      "silent_hours_start_time": {
+        "name": "Silent Hours Start Time"
+      },
+      "silent_hours_end_time": {
+        "name": "Silent Hours End Time"
+      }
+    }
+  }
+}
