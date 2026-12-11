@@ -1,5 +1,10 @@
 """Config flow for Fresh Intellivent integration."""
 from __future__ import annotations
+from homeassistant.helpers.selector import (
+    TextSelector,
+    TextSelectorConfig,
+    TextSelectorType,
+)
 
 import asyncio
 import dataclasses
@@ -286,7 +291,7 @@ class FreshIntelliventSkyConfigFlow(ConfigFlow, domain=DOMAIN):
         return self.async_show_form(
             step_id="auth_manual",
             description_placeholders=self.context["title_placeholders"],
-            data_schema=vol.Schema({vol.Optional(CONF_AUTH_KEY): str}),
+            data_schema=vol.Schema({vol.Optional(CONF_AUTH_KEY): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD))}),
             errors=errors,
         )
 
